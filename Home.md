@@ -63,14 +63,14 @@ Non-goals:
 >>> Or calculate manually: 
 >>> “dDDH uses the sequence similarity of conserved regions between two genomes of interest (23) to calculate genome-to-genome distances. These distances are converted to a dDDH value, which is intended to be analogous to DDH values obtained using traditional laboratory methods (23). There are three formulas for calculating dDDH values between two genomes using either (i) the length of all matches divided by the total genome length, (ii) the sum of all identities found in matches divided by the overall match length, and (iii) the sum of all identities found in matches divided by the total genome length, with the second formula being recommended for assigning species designations for draft genomes (24, 25).” https://journals.asm.org/doi/10.1128/msystems.00236-18#:~:text=There%20are%20three%20formulas%20for,divided%20by%20the%20total%20genome 
 
->>5. Compare the genome assemblies to the ancestor strains (REL606 or REL607)
+5. Compare the genome assemblies to the ancestor strains (REL606 or REL607)
 
 >>> a. Same thing as above in (3), but will only compare the strains to the ancestor strain and not to each other.
 
->>6. Provide ANI, Mash, and dDDH measures generated for all these comparisons
+6. Provide ANI, Mash, and dDDH measures generated for all these comparisons
 >>> a. Create a tab-delimited file
 
->>7. Visualize the results
+7. Visualize the results
 
 >>> a. Possible phylogenetic tree
 
