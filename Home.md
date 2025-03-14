@@ -25,5 +25,55 @@ Goals:
 * Effectively incorporate software tools to compute ANI, Mash, and dDDH metrics
   
 Non-goals:
-
 * Don’t need to compare each population to other populations
+
+### Proposed Solution
+* Don’t need to compare each population to other populations
+
+1. Automatically retrieve the 264 genomes’ raw sequencing reads (from the work of Tenaillon et al.) from NCBI BioProject PRJNA294072 
+
+>>> a. Split genomes into 2 groups for each ancestor. Run pipeline with one group at a time
+
+2. Retrieve ancestor strain genomes
+
+3. QC reads and assemble genomes
+
+>>> a. FastQC used to QC reads from Illumina data to see raw data
+
+>>> b. Trim reads with Trimmomatic 
+
+>>> c. FastQC used to see after trimming
+
+>>> d. SPAdes -> Assemble the genomes
+
+4. Compare genome assemblies from the same population using the 3 metrics listed on the preceding slide
+
+>> a. ANI
+
+>>> [FastANI](https://github.com/ParBLiSS/FastANI) 
+
+>> b. Mash
+
+>>> [MASH](https://github.com/marbl/mash)
+
+>> c. dDDH
+
+>>> [dDDH](https://ggdc.dsmz.de/ggdc.php) 
+
+>>> Or calculate manually: 
+>>> “dDDH uses the sequence similarity of conserved regions between two genomes of interest (23) to calculate genome-to-genome distances. These distances are converted to a dDDH value, which is intended to be analogous to DDH values obtained using traditional laboratory methods (23). There are three formulas for calculating dDDH values between two genomes using either (i) the length of all matches divided by the total genome length, (ii) the sum of all identities found in matches divided by the overall match length, and (iii) the sum of all identities found in matches divided by the total genome length, with the second formula being recommended for assigning species designations for draft genomes (24, 25).” https://journals.asm.org/doi/10.1128/msystems.00236-18#:~:text=There%20are%20three%20formulas%20for,divided%20by%20the%20total%20genome 
+
+>> 5. Compare the genome assemblies to the ancestor strains (REL606 or REL607)
+
+>>> a. Same thing as above in (3), but will only compare the strains to the ancestor strain and not to each other.
+
+>> 6. Provide ANI, Mash, and dDDH measures generated for all these comparisons
+>>> a. Create a tab-delimited file
+
+>> 7. Visualize the results
+
+>>> a. Possible phylogenetic tree
+
+ >>> (idea from source paper): graph of mutations compared across individual genomes. Each line is from a different population 
+![image](https://github.com/user-attachments/assets/ebe6ec55-2288-4cb9-b7d4-781aef95a72a)
+
