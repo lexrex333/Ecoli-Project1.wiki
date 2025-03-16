@@ -30,7 +30,7 @@ Non-goals:
 
 ### Proposed Solution
 
-![Ecoli Comp Bio Flow Chart (1)](https://github.com/user-attachments/assets/216fe96a-d56a-4fc1-a50d-1a51b23d1ff2)
+![Ecoli Comp Bio Flow Chart (2)](https://github.com/user-attachments/assets/c3018550-42c4-42f0-b4aa-e13bd5ca684c)
 
 1. Automatically retrieve the 264 genomes’ raw sequencing reads (from the work of Tenaillon et al.) from NCBI SRA (accession numbers in supplementary data)
 
