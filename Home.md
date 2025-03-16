@@ -70,6 +70,6 @@ Non-goals:
 7. Visualize the results
 
 > a. (idea from source paper): graph of mutations compared across individual genomes. Each line is from a different population. Use NumPy
-![image](https://github.com/user-attachments/assets/ebe6ec55-2288-4cb9-b7d4-781aef95a72a)
->> image from Tenaillon _et al._
+>>![image](https://github.com/user-attachments/assets/ebe6ec55-2288-4cb9-b7d4-781aef95a72a)
+>>> image from Tenaillon _et al._
 
