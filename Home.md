@@ -74,20 +74,8 @@ Non-goals:
 >>> image from Tenaillon _et al._
 
 ### Milestones
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-5cd3958f-7fff-9ea8-5120-f63d44b9d300"><div dir="ltr" style="margin-left:0pt;" align="left">
-  | Responsibilities to be done by date listed: |  
--- | -- | --
-Week | Due on Monday | Lexi | Michaela | John | Olive | Overall Goals
-March 11-17 | Design doc + initial presentation | Design Doc (All), PPT (Implementation Plan + Flow Chart) | Design Doc (overview); Powerpoint (Introduction) | Powerpoint (Introduction)Design Doc | Design doc (everything); PPT (implementation plan) | Complete Design Document and Initial Presentation
-March 18-24 | Repo check 1 @ 5:30pm | Install softwares; Data acquisitiondDDH | Install softwares formatting repo (tbd)Figure out dDDh | Install softwaresData AcquisitionFormat Data | Install softwareLook into how to calculate dDDHWork on GitHub | Have all software tools downloaded; figure out how to calculate dDDH; Code for downloading genomes
-March 25-31 | 5-min progress presentation | FastQC- before Trimmomatic and after in pipelineFunction to compare genomes - dict of pop genome vs pop genome and pop genome vs ancestor genome | Run Trimmomatic after FastQCStart function to compare genomes. | Work on presentationUpdate Git HubOutline Draft Application Note | Work on presentationCode for SPAdes assembly + test code with fastQC and Trimmomatic | Code for our section of fastQC, Trimmomatic, and SPAdes; create a function to compare genomes
-April 1-7 | Repo check 2 @ 5:30pm | FastANI Rough Draft NoteProgress Presentation | Work on progress presentation Work on visuals for comparisons Start rough draft for application note | Complete MASH analysisDraft Application Note | Code to calculate dDDH for genome comparisonsWork on rough draft app note | Code for ANI, MASH, and dDDH comparisons
-April 8-14 | 5-min progress presentation @ 2:30 + rough draft app note @ 10pm | Debug just in casePresentationRough Draft Note | Work on visuals if any problemsRough draft note | Finish Rough Draft App NoteBegin final draft presentation | Work on presentationWork on rough draft app noteCreate output file with ANI/Mash/dDDH | Create output file + 1-2 graphs with results; Make our rough draft app note
-April 15-21 | Repo check 3 @ 5:30pm | DebugFinal PresentationFinal app note | Work on final presentation + final app note Debug | DebugFinal Presentation | DebugWork on repoWork on app note + final presentation | Code corrections + Start Final Presentation
-April 22 - May 2 (Friday) | Final presentation, final project code, + final app note @ 4pm | Finish everythingPractice presenting | Finish Practice presenting | Present Final Code/Presentation | Work on final presentation + app notePractice presenting | Finish Presentation, practice presenting, and finish app note
+![image](https://github.com/user-attachments/assets/85cd3b2d-8648-45b2-956f-56e65a8b81eb)
+![image](https://github.com/user-attachments/assets/072c0acd-d26a-4f64-8032-730a7d17a6fe)
+![image](https://github.com/user-attachments/assets/d2d802ad-7cd1-41a2-b841-d6fb66544c77)
 
-</div></b><!--EndFragment-->
-</body>
-</html>
+
