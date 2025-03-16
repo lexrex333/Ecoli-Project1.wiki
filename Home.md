@@ -76,6 +76,6 @@ Non-goals:
 ### Milestones
 ![image](https://github.com/user-attachments/assets/85cd3b2d-8648-45b2-956f-56e65a8b81eb)
 ![image](https://github.com/user-attachments/assets/072c0acd-d26a-4f64-8032-730a7d17a6fe)
-![image](https://github.com/user-attachments/assets/d2d802ad-7cd1-41a2-b841-d6fb66544c77)
+![image](https://github.com/user-attachments/assets/0ae3a3d1-9197-4a85-96f6-ff4934768a56)
 
 
