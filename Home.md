@@ -6,7 +6,7 @@ _Escherichia coli_ is a major component that surrounds life on Earth, varying fr
 
 The Long Term Evolution Experiment observes and quantifies the process of evolution in action by growing twelve populations of _E. coli_ that were subcultured from two almost-identical ancestral strains. These two strains, REL606 and REL607, are each ancestors to six ongoing populations. Every day, each population was propagated by transferring 1% of the previous day’s culture into fresh medium. The glucose medium acts as a limiting nutrient for the strains, and runs out once they have grown 100-fold, and propagation is repeated the next day. 
 
-This project aims to compare the evolutionary divergence over time within each of these twelve _E. coli_ populations throughout 50,000 generations. Using 264 genomes sequenced by Tenaillon et al., we compare each population to its ancestral strain (REL606 or REL607) from 1988. Here, we present a pipeline to quantify and visualize the genome similarities of each strain in relation to its ancestors using metrics of average nucleotide identity (ANI), Mash, and digital DNA-DNA hybridization (dDDH). Previous research from Tenaillon et al. observed genetic changes within each population over time, but did not use these same metrics (ANI, Mash, dDDH) to compare populations to their ancestors.
+This project aims to compare the evolutionary divergence over time within each of these twelve _E. coli_ populations throughout 50,000 generations. Using 264 genomes sequenced by Tenaillon et al., we compare each population to the ancestral strain (REL606) from 1988. Here, we present a pipeline to quantify and visualize the genome similarities of each strain in relation to its ancestors using metrics of average nucleotide identity (ANI), Mash, and digital DNA-DNA hybridization (dDDH). Previous research from Tenaillon et al. observed genetic changes within each population over time, but did not use these same metrics (ANI, Mash, dDDH) to compare populations to their ancestors.
 
 ##### References: 
 [LTEE Introduction](https://the-ltee.org/about/)
@@ -32,9 +32,7 @@ Non-goals:
 
 1. Automatically retrieve the 264 genomes’ raw sequencing reads (from the work of Tenaillon et al.) from NCBI SRA (accession numbers in supplementary data)
 
-> a. Split genomes into 2 groups for each ancestor. Run pipeline with one group at a time
-
-2. Retrieve ancestor strain genomes
+2. Retrieve ancestor strain genome from NCBI Nucleotide
 
 3. QC reads and assemble genomes
 
@@ -60,7 +58,7 @@ Non-goals:
 
 >> Calculate manually
 
-5. Compare the genome assemblies to the ancestor strains (REL606 or REL607)
+5. Compare the genome assemblies to the ancestor strain (REL606)
 
 > a. Same thing as above in (3), but will only compare the strains to the ancestor strain and not to each other.
 
