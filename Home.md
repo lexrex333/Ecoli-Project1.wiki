@@ -2,11 +2,11 @@ Welcome to the Ecoli-Project1 wiki!
 # Ecoli-Project1
 ## Design Doc
 ### Overview
-Escherichia coli is a major component that surrounds life on Earth, varying from causing disease to providing benefits within human microbiomes. In just the human colon alone, there are around a billion E. coli cells (LTEE Introduction)! Research of E. coli has allowed for significant discoveries in the dynamics and attributes of microbial life. E. coli plays a pivotal role in this research as it can proliferate rapidly. The bacteria only take a few hours to grow 100-fold from its initial population size, representing 6 and ⅔ generations. Because of this rapid duplication that occurs in bacteria, horizontal gene transfer and genome rearrangement occur at a significantly greater rate than in other types of populations. The variation between different generations of bacteria can develop quickly as the proliferation time is minimal. As a result, the documentation of each generation can provide insight into the development of variation. The Long Term Evolution Experiment is a great example of the documentation of E. coli, especially since E. coli can be preserved and used at a later date.
+_Escherichia coli_ is a major component that surrounds life on Earth, varying from causing disease to providing benefits within human microbiomes. In just the human colon alone, there are around a billion _E. coli_ cells (LTEE Introduction)! Research of _E. coli_ has allowed for significant discoveries in the dynamics and attributes of microbial life. _E. coli_ plays a pivotal role in this research as it can proliferate rapidly. The bacteria only take a few hours to grow 100-fold from its initial population size, representing 6 and ⅔ generations. Because of this rapid duplication that occurs in bacteria, horizontal gene transfer and genome rearrangement occur at a significantly greater rate than in other types of populations. The variation between different generations of bacteria can develop quickly as the proliferation time is minimal. As a result, the documentation of each generation can provide insight into the development of variation. The Long Term Evolution Experiment is a great example of the documentation of E. coli, especially since _E. coli_ can be preserved and used at a later date.
 
-The Long Term Evolution Experiment observes and quantifies the process of evolution in action by growing twelve populations of E. coli that were subcultured from two almost-identical ancestral strains. These two strains, REL606 and REL607, are each ancestors to six ongoing populations. Every day, each population was propagated by transferring 1% of the previous day’s culture into fresh medium. The glucose medium acts as a limiting nutrient for the strains, and runs out once they have grown 100-fold, and propagation is repeated the next day. 
+The Long Term Evolution Experiment observes and quantifies the process of evolution in action by growing twelve populations of _E. coli_ that were subcultured from two almost-identical ancestral strains. These two strains, REL606 and REL607, are each ancestors to six ongoing populations. Every day, each population was propagated by transferring 1% of the previous day’s culture into fresh medium. The glucose medium acts as a limiting nutrient for the strains, and runs out once they have grown 100-fold, and propagation is repeated the next day. 
 
-This project aims to compare the evolutionary divergence over time within each of these twelve E. coli populations throughout 50,000 generations. Using 264 genomes sequenced by Tenaillon et al., we compare each population to its ancestral strain (REL606 or REL607) from 1988. Here, we present a pipeline to quantify and visualize the genome similarities of each strain in relation to its ancestors using metrics of average nucleotide identity (ANI), Mash, and digital DNA-DNA hybridization (dDDH). Previous research from Tenaillon et al. observed genetic changes within each population over time, but did not use these same metrics (ANI, Mash, dDDH) to compare populations to their ancestors.
+This project aims to compare the evolutionary divergence over time within each of these twelve _E. coli_ populations throughout 50,000 generations. Using 264 genomes sequenced by Tenaillon et al., we compare each population to its ancestral strain (REL606 or REL607) from 1988. Here, we present a pipeline to quantify and visualize the genome similarities of each strain in relation to its ancestors using metrics of average nucleotide identity (ANI), Mash, and digital DNA-DNA hybridization (dDDH). Previous research from Tenaillon et al. observed genetic changes within each population over time, but did not use these same metrics (ANI, Mash, dDDH) to compare populations to their ancestors.
 
 ##### References: 
 [LTEE Introduction](https://the-ltee.org/about/)
@@ -26,54 +26,50 @@ Goals:
   
 Non-goals:
 * Don’t need to compare each population to other populations
+* Don’t need to align sequences to each other
 
 ### Proposed Solution
-* Don’t need to compare each population to other populations
 
-1. Automatically retrieve the 264 genomes’ raw sequencing reads (from the work of Tenaillon et al.) from NCBI BioProject PRJNA294072 
+1. Automatically retrieve the 264 genomes’ raw sequencing reads (from the work of Tenaillon et al.) from NCBI SRA (accession numbers in supplementary data)
 
->>> a. Split genomes into 2 groups for each ancestor. Run pipeline with one group at a time
+> a. Split genomes into 2 groups for each ancestor. Run pipeline with one group at a time
 
 2. Retrieve ancestor strain genomes
 
 3. QC reads and assemble genomes
 
->>> a. FastQC used to QC reads from Illumina data to see raw data
+> a. FastQC used to QC reads from Illumina data to see raw data
 
->>> b. Trim reads with Trimmomatic 
+> b. Trim reads with Trimmomatic 
 
->>> c. FastQC used to see after trimming
+> c. FastQC used again after trimming
 
->>> d. SPAdes -> Assemble the genomes
+> d. SPAdes used to assemble the genomes
 
-4. Compare genome assemblies from the same population using the 3 metrics listed on the preceding slide
+4. Compare genome assemblies from the same population using ANI, Mash, and dDDH
 
->> a. ANI
+> a. ANI:
 
->>> [FastANI](https://github.com/ParBLiSS/FastANI) 
+>> [FastANI](https://github.com/ParBLiSS/FastANI) 
 
->> b. Mash
+> b. Mash:
 
->>> [MASH](https://github.com/marbl/mash)
+>> [MASH](https://github.com/marbl/mash)
 
->> c. dDDH
+> c. dDDH:
 
->>> [dDDH](https://ggdc.dsmz.de/ggdc.php) 
-
->>> Or calculate manually: 
->>> “dDDH uses the sequence similarity of conserved regions between two genomes of interest (23) to calculate genome-to-genome distances. These distances are converted to a dDDH value, which is intended to be analogous to DDH values obtained using traditional laboratory methods (23). There are three formulas for calculating dDDH values between two genomes using either (i) the length of all matches divided by the total genome length, (ii) the sum of all identities found in matches divided by the overall match length, and (iii) the sum of all identities found in matches divided by the total genome length, with the second formula being recommended for assigning species designations for draft genomes (24, 25).” https://journals.asm.org/doi/10.1128/msystems.00236-18#:~:text=There%20are%20three%20formulas%20for,divided%20by%20the%20total%20genome 
+>> Calculate manually
 
 5. Compare the genome assemblies to the ancestor strains (REL606 or REL607)
 
->>> a. Same thing as above in (3), but will only compare the strains to the ancestor strain and not to each other.
+> a. Same thing as above in (3), but will only compare the strains to the ancestor strain and not to each other.
 
 6. Provide ANI, Mash, and dDDH measures generated for all these comparisons
->>> a. Create a tab-delimited file
+> a. Create a tab-delimited file
 
 7. Visualize the results
 
->>> a. Possible phylogenetic tree
-
- >>> (idea from source paper): graph of mutations compared across individual genomes. Each line is from a different population 
+> a. (idea from source paper): graph of mutations compared across individual genomes. Each line is from a different population. Use NumPy
 ![image](https://github.com/user-attachments/assets/ebe6ec55-2288-4cb9-b7d4-781aef95a72a)
+>> image from Tenaillon _et al._
 
