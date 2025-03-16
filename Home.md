@@ -30,11 +30,11 @@ Non-goals:
 
 ### Proposed Solution
 
-![Ecoli Comp Bio Flow Chart](https://github.com/user-attachments/assets/e51f82ee-e47f-479f-9549-8d7118efb85c)
+![Ecoli Comp Bio Flow Chart (1)](https://github.com/user-attachments/assets/216fe96a-d56a-4fc1-a50d-1a51b23d1ff2)
 
 1. Automatically retrieve the 264 genomes’ raw sequencing reads (from the work of Tenaillon et al.) from NCBI SRA (accession numbers in supplementary data)
 
-2. Retrieve ancestor strain genome from NCBI Nucleotide
+2. Retrieve ancestor strain REL606 genome from NCBI Nucleotide: We were initially going to separate the 2 groups of 12 populations because 6 came from each ancestor strain. Still, there was no way to find the REL607 strain because the LTE website didn't supply that information, and other papers only used the REL606 strain for comparisons. They only differ by 8 point mutations, which are fairly similar strains. 
 
 3. QC reads and assemble genomes
 
