@@ -30,6 +30,8 @@ Non-goals:
 
 ### Proposed Solution
 
+![Ecoli Comp Bio Flow Chart](https://github.com/user-attachments/assets/e51f82ee-e47f-479f-9549-8d7118efb85c)
+
 1. Automatically retrieve the 264 genomes’ raw sequencing reads (from the work of Tenaillon et al.) from NCBI SRA (accession numbers in supplementary data)
 
 2. Retrieve ancestor strain genome from NCBI Nucleotide
@@ -68,6 +70,6 @@ Non-goals:
 7. Visualize the results
 
 > a. (idea from source paper): graph of mutations compared across individual genomes. Each line is from a different population. Use NumPy
->>![image](https://github.com/user-attachments/assets/ebe6ec55-2288-4cb9-b7d4-781aef95a72a)
->>> image from Tenaillon _et al._
+![image](https://github.com/user-attachments/assets/ebe6ec55-2288-4cb9-b7d4-781aef95a72a)
+>> image from Tenaillon _et al._
 
