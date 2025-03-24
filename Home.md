@@ -74,5 +74,4 @@ Non-goals:
 >>> image from Tenaillon _et al._
 
 ### Milestones
-![Screenshot 2025-03-16 150959](https://github.com/user-attachments/assets/db86738b-5757-468e-a5c3-3cea73c2cfb7)
-
+![milestones](https://github.com/user-attachments/assets/f9858288-e180-421b-afc7-fad06520ac47)
