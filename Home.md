@@ -29,6 +29,11 @@ Non-goals:
 * Don’t need to align sequences to each other
 
 ### Proposed Solution
+The following contains our ending pipeline:
+
+![Ecoli Comp Bio Flow Chart FINAL](https://github.com/user-attachments/assets/2f893ad0-394d-4ece-a13b-62f683399cd6)
+
+However, with more time, we would be able to implement the following into the previous diagram:
 
 ![Ecoli Comp Bio Flow Chart (2)](https://github.com/user-attachments/assets/c3018550-42c4-42f0-b4aa-e13bd5ca684c)
 
